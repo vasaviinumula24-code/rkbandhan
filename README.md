@@ -1,6 +1,6 @@
-# Raksha Bandhan message
+# Raksha Bandhan message for Yaswanth
 
-A 5-page React site for an elder sister to send her brother on Raksha Bandhan. No custom backend.
+A 5-page React site from an elder sister to Yaswanth. No custom backend.
 
 ## Local preview
 
@@ -11,9 +11,9 @@ npm run dev
 
 ## Put on GitHub (include the video)
 
-Push **this folder** (`FOSS`) as the repository root. Include `public/wahtup.mp4` so the video works after deploy. Do **not** upload `node_modules` (it is listed in `.gitignore`).
+Push **this folder** (`FOSS`) as the repository root. Include `public/wahtup.mp4`. Do **not** upload `node_modules`.
 
-On GitHub: **New repository** → create it empty → in this folder:
+If Vercel shows its own **404: NOT_FOUND** page, GitHub likely does not have these files yet, or Vercel Root Directory is set to a folder that does not exist. Push this whole folder first, then redeploy.
 
 ```bash
 git add .
@@ -26,8 +26,13 @@ git push -u origin main
 ## Deploy on Vercel (to get a URL)
 
 1. Import that GitHub repo at [vercel.com](https://vercel.com).
-2. Framework: **Vite**. Build: `npm run build`. Output: `dist`.
-3. Deploy. Send your brother the URL.
+2. **Root Directory:** leave empty (this project lives at the repo root, not in a subfolder).
+3. **Framework:** Vite.
+4. **Build command:** `npm run build`.
+5. **Output directory:** `dist`.
+6. Deploy, then send Yaswanth the URL.
+
+If you still see Vercel’s 404, open the project → **Settings** → **General**, check those four fields, then **Deployments** → **Redeploy**.
 
 ## Personalize
 
