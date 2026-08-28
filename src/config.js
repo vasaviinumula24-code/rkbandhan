@@ -50,9 +50,9 @@ export const pages = {
     title: "Please write a short answer",
     prompt: `In one or two lines, what is one good habit you learned from me, ${sisterName}?`,
     placeholder: "Type your answer here",
-    submitLabel: "Send my answer",
-    sendingLabel: "Sending your answer…",
-    sendOk: "Your answer was sent. Thank you for writing it.",
+    submitLabel: "Email your sister",
+    sendingLabel: "Sending…",
+    sendOk: "message sent",
     sendFail:
       "Your answer could not be sent. Please check your internet and try again.",
     retryLabel: "Try sending again",
