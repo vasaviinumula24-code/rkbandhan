@@ -45,6 +45,6 @@ export const pages = {
     kicker: "Page 5 of 5",
     title: `Thank you, ${brotherName}`,
     blessing: `On this Raksha Bandhan, I pray for your health, good work, and a peaceful mind. I am proud to be your elder sister. I will stand by you, and I trust you will also look after our family with respect.`,
-    rakhiNote: "Tie the rakhi with a calm heart. May this year be kind to you.",
+    rakhiNote: "May this year be kind to you.",
   },
 };
