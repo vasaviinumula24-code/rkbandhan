@@ -1,10 +1,6 @@
 export const sisterName = "Your Didi";
 export const brotherName = "Yaswanth";
 
-// Inbox address used exactly as given. Do not change to Gmail.
-export const sisterEmail = "vasaviinumula24@mail.com";
-export const formSubmitUrl = `https://formsubmit.co/ajax/${sisterEmail}`;
-
 export const pages = {
   message: {
     kicker: "Raksha Bandhan",
@@ -45,20 +41,9 @@ export const pages = {
       { id: "both", label: "Both, at different times" },
     ],
   },
-  questionThree: {
-    kicker: "Page 5 of 5",
-    title: "Please write a short answer",
-    prompt: `In one or two lines, what is one good habit you learned from me, ${sisterName}?`,
-    placeholder: "Type your answer here",
-    submitLabel: "Email your sister",
-    sendingLabel: "Sending…",
-    sendOk: "message sent",
-    sendFail:
-      "Your answer could not be sent. Please check your internet and try again.",
-    retryLabel: "Try sending again",
-  },
   close: {
-    title: "Thank you for reading this",
+    kicker: "Page 5 of 5",
+    title: `Thank you, ${brotherName}`,
     blessing: `On this Raksha Bandhan, I pray for your health, good work, and a peaceful mind. I am proud to be your elder sister. I will stand by you, and I trust you will also look after our family with respect.`,
     rakhiNote: "Tie the rakhi with a calm heart. May this year be kind to you.",
   },
